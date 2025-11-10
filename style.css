@@ -1,0 +1,68 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  .title {
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+    margin: 0;
+  }
+  
+  .controls {
+    text-align: center;
+    padding: 8px;
+    background: #f4f4f4;
+  }
+  
+  #searchBox {
+    padding: 6px;
+    width: 200px;
+  }
+  
+  button {
+    padding: 6px 10px;
+    margin: 3px;
+    cursor: pointer;
+  }
+  
+  #map {
+    width: 100%;
+    height: calc(100% - 120px);
+  }
+  
+  .leaflet-popup-content {
+    font-size: 14px;
+  }
+  
+  .leaflet-popup-content img {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-top: 5px;
+  }
+  
+  /* Popup fade-in animation */
+  .leaflet-popup-content-wrapper {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+  }
+  
+  /* Responsive layout for mobile */
+  @media (max-width: 600px) {
+    #searchBox {
+      width: 150px;
+    }
+  
+    button {
+      font-size: 12px;
+      padding: 5px 8px;
+    }
+  }
+  
